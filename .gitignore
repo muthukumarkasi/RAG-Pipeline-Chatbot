@@ -1,0 +1,12 @@
+@"
+# Secrets
+.env
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# FAISS index
+faiss_db/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
